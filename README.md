@@ -75,9 +75,10 @@ A foundational element of Project Hydra is the integration of visual representat
 
 All project links are fully validated under secure `https://` protocols to ensure smooth evaluator review:
 
-*   **GitHub Repository Link:** `https://[Your-Google-Drive-Folder-Link]`  
+*   **GitHub Repository Link:** `info4prashitha-hue-2026
     *(Secure Google Drive folder housing all implementation assets, visual templates, and this markdown guide)*
-*   **Detailed Project Report Link:** `https://notebooklm.google.com/notebook/53528715-9ba9-48d9-8583-b712899500b4?pli=1`  
+*   **Detailed Project Report Link:** `https://notebooklm.google.com/notebook/53528715-9ba9-48d9-8583-b712899500b4?pli=1
+.`  
     *(Direct link to the interactive, fully compiled strategic portfolio inside the workspace)*
 *   **Project Deployed Link:** `https://[Your-Google-Drive-Folder-Link]`  
     *(Google Drive folder containing operational landing page mockups, visual guidelines, and strategy slides)*
